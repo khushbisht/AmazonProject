@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Login Page with Show Password</title>
+  <title>Login Page
+  </title>
   <link rel="icon" href="fevicon.png" type="image/png">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,700" />
   <link rel="stylesheet" href="style.css" />
@@ -22,6 +23,8 @@
           5 2.24 5 5-2.24 5-5 5zm0-8.5c-1.93 0-3.5 1.57-3.5 3.5s1.57 3.5 3.5 3.5
           3.5-1.57 3.5-3.5-1.57-3.5-3.5-3.5z"/>
         </svg>
+
+
       </div>
       <button class="login-btn" type="submit">Log In</button>
     </form>
@@ -34,13 +37,10 @@
     const password = document.querySelector('#password');
 
     togglePassword.addEventListener('click', function () {
-      // toggle the type attribute
       const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
       password.setAttribute('type', type);
-      // toggle the eye icon fill color
       this.style.fill = type === 'password' ? '#888' : '#36bbf7';
     });
   </script>
 </body>
 </html>
-
